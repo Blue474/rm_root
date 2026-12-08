@@ -11,7 +11,7 @@ IMPORTANT: change line 21 (The line that creates the mounted volume for the Test
 to reflect the path on your system to your test data. Specifically "~/TestData" should be replaced with whatever
 path you have to the TestData folder
 
-Open two terminals. 
+# Open two terminals. 
 
 # On the first terminal, run the following command:
 
