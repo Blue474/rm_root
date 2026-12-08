@@ -7,7 +7,7 @@ CRUCIAL NOTE: ghcr.io/blue474/rm_vision:latest needs to have the username replac
 your username and repo name to actually pull from your image. The image is only generated
 if you enable jobs on your repo and when you push to main.
 
-IMPORTANT: change line 20 (The line that creates the mounted volume for the TestData directory) 
+IMPORTANT: change line 21 (The line that creates the mounted volume for the TestData directory) 
 to reflect the path on your system to your test data. Specifically "~/TestData" should be replaced with whatever
 path you have to the TestData folder
 
